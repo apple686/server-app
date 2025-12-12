@@ -2,7 +2,7 @@
 export default function Home() {
   return (
     <div className="">
-      pages
+      pages1
     </div>
   );
 }
